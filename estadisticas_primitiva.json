@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "12/12/2026 11:34",
+  "ultima_actualizacion": "14/12/2026 09:24",
   "total_sorteos": 4159,
   "fecha_primer_sorteo": "17/10/1985",
   "fecha_ultimo_sorteo": "9/07/2026",
@@ -679,67 +679,67 @@
       ]
     },
     "v1a": {
-      "sorteos": 89,
+      "sorteos": 88,
       "numeros": [
         {
           "numero": 36,
           "frecuencia": 17,
-          "porcentaje": 19.1,
+          "porcentaje": 19.32,
           "dias_retraso": 5
-        },
-        {
-          "numero": 43,
-          "frecuencia": 17,
-          "porcentaje": 19.1,
-          "dias_retraso": 0
         },
         {
           "numero": 12,
           "frecuencia": 16,
-          "porcentaje": 17.98,
+          "porcentaje": 18.18,
           "dias_retraso": 3
         },
         {
           "numero": 30,
           "frecuencia": 16,
-          "porcentaje": 17.98,
+          "porcentaje": 18.18,
+          "dias_retraso": 0
+        },
+        {
+          "numero": 43,
+          "frecuencia": 16,
+          "porcentaje": 18.18,
           "dias_retraso": 0
         },
         {
           "numero": 16,
           "frecuencia": 15,
-          "porcentaje": 16.85,
+          "porcentaje": 17.05,
           "dias_retraso": 14
         },
         {
           "numero": 22,
           "frecuencia": 15,
-          "porcentaje": 16.85,
+          "porcentaje": 17.05,
           "dias_retraso": 0
         },
         {
           "numero": 25,
           "frecuencia": 15,
-          "porcentaje": 16.85,
+          "porcentaje": 17.05,
           "dias_retraso": 2
         },
         {
           "numero": 33,
           "frecuencia": 15,
-          "porcentaje": 16.85,
+          "porcentaje": 17.05,
           "dias_retraso": 1
         },
         {
           "numero": 40,
           "frecuencia": 15,
-          "porcentaje": 16.85,
+          "porcentaje": 17.05,
           "dias_retraso": 3
         },
         {
-          "numero": 2,
+          "numero": 18,
           "frecuencia": 14,
-          "porcentaje": 15.73,
-          "dias_retraso": 13
+          "porcentaje": 15.91,
+          "dias_retraso": 4
         }
       ]
     }
