@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "16/12/2026 09:39",
+  "ultima_actualizacion": "19/12/2026 00:57",
   "total_sorteos": 1961,
   "fecha_primer_sorteo": "13/02/2004",
   "fecha_ultimo_sorteo": "10/07/2026",
@@ -699,66 +699,66 @@
       ]
     },
     "v1a": {
-      "sorteos": 58,
+      "sorteos": 57,
       "numeros": [
         {
           "numero": 17,
-          "frecuencia": 11,
-          "porcentaje": 18.97,
+          "frecuencia": 10,
+          "porcentaje": 17.54,
           "dias_retraso": 2
         },
         {
           "numero": 26,
           "frecuencia": 10,
-          "porcentaje": 17.24,
+          "porcentaje": 17.54,
           "dias_retraso": 4
-        },
-        {
-          "numero": 44,
-          "frecuencia": 10,
-          "porcentaje": 17.24,
-          "dias_retraso": 3
         },
         {
           "numero": 5,
           "frecuencia": 9,
-          "porcentaje": 15.52,
+          "porcentaje": 15.79,
           "dias_retraso": 1
         },
         {
           "numero": 10,
           "frecuencia": 9,
-          "porcentaje": 15.52,
+          "porcentaje": 15.79,
           "dias_retraso": 15
         },
         {
           "numero": 14,
           "frecuencia": 9,
-          "porcentaje": 15.52,
+          "porcentaje": 15.79,
           "dias_retraso": 0
+        },
+        {
+          "numero": 44,
+          "frecuencia": 9,
+          "porcentaje": 15.79,
+          "dias_retraso": 3
         },
         {
           "numero": 4,
           "frecuencia": 8,
-          "porcentaje": 13.79,
+          "porcentaje": 14.04,
           "dias_retraso": 7
         },
         {
           "numero": 6,
           "frecuencia": 8,
-          "porcentaje": 13.79,
+          "porcentaje": 14.04,
           "dias_retraso": 4
         },
         {
           "numero": 27,
           "frecuencia": 8,
-          "porcentaje": 13.79,
+          "porcentaje": 14.04,
           "dias_retraso": 27
         },
         {
           "numero": 34,
           "frecuencia": 8,
-          "porcentaje": 13.79,
+          "porcentaje": 14.04,
           "dias_retraso": 4
         }
       ]
