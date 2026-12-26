@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "23/12/2026 01:51",
+  "ultima_actualizacion": "26/12/2026 01:54",
   "total_sorteos": 1961,
   "fecha_primer_sorteo": "13/02/2004",
   "fecha_ultimo_sorteo": "10/07/2026",
@@ -699,66 +699,66 @@
       ]
     },
     "v1a": {
-      "sorteos": 56,
+      "sorteos": 55,
       "numeros": [
         {
           "numero": 17,
           "frecuencia": 10,
-          "porcentaje": 17.86,
+          "porcentaje": 18.18,
           "dias_retraso": 2
         },
         {
           "numero": 5,
           "frecuencia": 9,
-          "porcentaje": 16.07,
+          "porcentaje": 16.36,
           "dias_retraso": 1
         },
         {
           "numero": 10,
           "frecuencia": 9,
-          "porcentaje": 16.07,
+          "porcentaje": 16.36,
           "dias_retraso": 15
         },
         {
           "numero": 14,
           "frecuencia": 9,
-          "porcentaje": 16.07,
+          "porcentaje": 16.36,
           "dias_retraso": 0
         },
         {
           "numero": 26,
           "frecuencia": 9,
-          "porcentaje": 16.07,
+          "porcentaje": 16.36,
           "dias_retraso": 4
         },
         {
           "numero": 4,
           "frecuencia": 8,
-          "porcentaje": 14.29,
+          "porcentaje": 14.55,
           "dias_retraso": 7
         },
         {
           "numero": 6,
           "frecuencia": 8,
-          "porcentaje": 14.29,
+          "porcentaje": 14.55,
           "dias_retraso": 4
         },
         {
           "numero": 34,
           "frecuencia": 8,
-          "porcentaje": 14.29,
+          "porcentaje": 14.55,
           "dias_retraso": 4
         },
         {
           "numero": 37,
           "frecuencia": 8,
-          "porcentaje": 14.29,
+          "porcentaje": 14.55,
           "dias_retraso": 3
         },
         {
           "numero": 41,
           "frecuencia": 8,
-          "porcentaje": 14.29,
+          "porcentaje": 14.55,
           "dias_retraso": 6
         }
       ]
