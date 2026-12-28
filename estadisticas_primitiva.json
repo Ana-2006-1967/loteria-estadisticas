@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26/12/2026 01:54",
+  "ultima_actualizacion": "28/12/2026 00:43",
   "total_sorteos": 4159,
   "fecha_primer_sorteo": "17/10/1985",
   "fecha_ultimo_sorteo": "9/07/2026",
@@ -679,67 +679,67 @@
       ]
     },
     "v1a": {
-      "sorteos": 84,
+      "sorteos": 83,
       "numeros": [
-        {
-          "numero": 12,
-          "frecuencia": 16,
-          "porcentaje": 19.05,
-          "dias_retraso": 3
-        },
         {
           "numero": 36,
           "frecuencia": 16,
-          "porcentaje": 19.05,
+          "porcentaje": 19.28,
           "dias_retraso": 5
+        },
+        {
+          "numero": 12,
+          "frecuencia": 15,
+          "porcentaje": 18.07,
+          "dias_retraso": 3
         },
         {
           "numero": 30,
           "frecuencia": 15,
-          "porcentaje": 17.86,
+          "porcentaje": 18.07,
           "dias_retraso": 0
         },
         {
           "numero": 33,
           "frecuencia": 15,
-          "porcentaje": 17.86,
+          "porcentaje": 18.07,
           "dias_retraso": 1
-        },
-        {
-          "numero": 40,
-          "frecuencia": 15,
-          "porcentaje": 17.86,
-          "dias_retraso": 3
-        },
-        {
-          "numero": 16,
-          "frecuencia": 14,
-          "porcentaje": 16.67,
-          "dias_retraso": 14
         },
         {
           "numero": 18,
           "frecuencia": 14,
-          "porcentaje": 16.67,
+          "porcentaje": 16.87,
           "dias_retraso": 4
         },
         {
           "numero": 22,
           "frecuencia": 14,
-          "porcentaje": 16.67,
+          "porcentaje": 16.87,
           "dias_retraso": 0
         },
         {
           "numero": 25,
           "frecuencia": 14,
-          "porcentaje": 16.67,
+          "porcentaje": 16.87,
           "dias_retraso": 2
+        },
+        {
+          "numero": 40,
+          "frecuencia": 14,
+          "porcentaje": 16.87,
+          "dias_retraso": 3
         },
         {
           "numero": 43,
           "frecuencia": 14,
-          "porcentaje": 16.67,
+          "porcentaje": 16.87,
           "dias_retraso": 0
+        },
+        {
+          "numero": 16,
+          "frecuencia": 13,
+          "porcentaje": 15.66,
+          "dias_retraso": 14
         }
       ]
     }
