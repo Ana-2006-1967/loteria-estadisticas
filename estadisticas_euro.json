@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30/12/2026 02:18",
+  "ultima_actualizacion": "02/01/2027 02:19",
   "total_sorteos": 1961,
   "fecha_primer_sorteo": "13/02/2004",
   "fecha_ultimo_sorteo": "10/07/2026",
@@ -699,67 +699,67 @@
       ]
     },
     "v1a": {
-      "sorteos": 54,
+      "sorteos": 53,
       "numeros": [
         {
           "numero": 17,
           "frecuencia": 10,
-          "porcentaje": 18.52,
+          "porcentaje": 18.87,
           "dias_retraso": 2
         },
         {
           "numero": 5,
           "frecuencia": 9,
-          "porcentaje": 16.67,
+          "porcentaje": 16.98,
           "dias_retraso": 1
         },
         {
           "numero": 10,
           "frecuencia": 9,
-          "porcentaje": 16.67,
+          "porcentaje": 16.98,
           "dias_retraso": 15
         },
         {
           "numero": 14,
           "frecuencia": 9,
-          "porcentaje": 16.67,
+          "porcentaje": 16.98,
           "dias_retraso": 0
         },
         {
           "numero": 4,
           "frecuencia": 8,
-          "porcentaje": 14.81,
+          "porcentaje": 15.09,
           "dias_retraso": 7
         },
         {
           "numero": 6,
           "frecuencia": 8,
-          "porcentaje": 14.81,
+          "porcentaje": 15.09,
           "dias_retraso": 4
         },
         {
           "numero": 26,
           "frecuencia": 8,
-          "porcentaje": 14.81,
+          "porcentaje": 15.09,
           "dias_retraso": 4
         },
         {
           "numero": 37,
           "frecuencia": 8,
-          "porcentaje": 14.81,
+          "porcentaje": 15.09,
           "dias_retraso": 3
         },
         {
           "numero": 41,
           "frecuencia": 8,
-          "porcentaje": 14.81,
+          "porcentaje": 15.09,
           "dias_retraso": 6
         },
         {
-          "numero": 42,
+          "numero": 47,
           "frecuencia": 8,
-          "porcentaje": 14.81,
-          "dias_retraso": 6
+          "porcentaje": 15.09,
+          "dias_retraso": 1
         }
       ]
     }
